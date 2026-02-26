@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: jenkins-ec2-deploy-test
